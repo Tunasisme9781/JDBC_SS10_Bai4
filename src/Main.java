@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
-        Student student = new Student(1, "Nguyen Van A", 20);
+        Book book = new Book("Lap trinh Java", "Nguyen Van B", 150000.0);
 
-        System.out.println("ID: " + student.id + " - Name: " + student.name + " - Age: " + student.age);
+        System.out.println("Title: " + book.title + " - Author: " + book.author + " - Price: " + book.price);
     }
 }
