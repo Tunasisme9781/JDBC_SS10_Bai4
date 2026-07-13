@@ -1,19 +1,12 @@
-class Student {
-    // Các thuộc tính cơ bản (từ Bài tập 1)
-    String studentId;
-    String studentName;
+public class Student {
+    int id;
+    String name;
     int age;
 
-    // Bổ sung phương thức displayData() - Không truyền tham số
-    void displayData() {
-        System.out.println("=== Thông tin Sinh viên ===");
-        System.out.println("Mã sinh viên: " + studentId);
-        System.out.println("Tên sinh viên: " + studentName);
-        System.out.println("Tuổi: " + age);
-    }
-
-    public double calculateAvgScore(double math, double physics, double chemistry) {
-        return  (math + physics + chemistry) / 3;
+    public Student(int id, String name, int age) {
+        this.id = id;
+        this.name = name;
+        this.age = age;
     }
 
 
