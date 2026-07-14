@@ -23,11 +23,7 @@ public class ZooApp {
             Scanner sc = new Scanner(System.in);
             int choice = Integer.parseInt(sc.nextLine());
             switch (choice) {
-                case 0:
-                    System.out.println("Thoát chương trình...");
-                    System.exit(0);
-                    default:
-                        System.err.println("Chỉ chọn các số (0,1,2,3,4,5) để thao tác!");
+
                 case 1:
                     System.out.println("--- THÔNG TIN CÁC ĐỘNG VẬT ---");
                     for (int i = 0; i < animals.length; i++) {
@@ -92,6 +88,11 @@ public class ZooApp {
                         }
                     }
                     break;
+                case 0:
+                    System.out.println("Thoát chương trình...");
+                    System.exit(0);
+                default:
+                    System.err.println("Chỉ chọn các số (0,1,2,3,4,5) để thao tác!");
             }
 
         } while (true);
